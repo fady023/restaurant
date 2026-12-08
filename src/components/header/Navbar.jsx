@@ -18,7 +18,7 @@ const Navbar = () => {
           </div>
 
           <ul className="nav-links">
-            <li className="active"><NavLink to={"/"}>Home</NavLink></li>
+            <li><NavLink to={"/"}>Home</NavLink></li>
             <li><NavLink to={"/about"}>About</NavLink></li>
             <li><NavLink to={"/menu"}>Menu</NavLink></li>
             <li><NavLink to={"/book"}>Book A Table</NavLink></li>
