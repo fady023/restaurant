@@ -1,6 +1,8 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import api from "../../api/axios";
 import "./menu.css";
-import fried from "./../../imgs/friedeggs.png"
+
+/* import fried from "./../../imgs/friedeggs.png"
 import haw from "./../../imgs/Hawaiian Pizza.png"
 import mart from "./../../imgs/Martinez Cocktail.png"
 import but from "./../../imgs/Butterscotch Cake.png"
@@ -16,9 +18,9 @@ import panda from "../../imgs/foodpanda.png"
 import deliver from "../../imgs/deliveroo.png"
 import insta from "../../imgs/instacart.png"
 import just from "../../imgs/justeat.png"
-import didi from "../../imgs/didifood.png"
+import didi from "../../imgs/didifood.png" */
 
-const menuData = [
+/* const menuData = [
   { id: 1, name: "Fried Eggs", price: 9.99, category: "Breakfast", img:`${fried}` },
   { id: 2, name: "Hawaiian Pizza", price: 15.99, category: "Main Dishes", img: `${haw}` },
   { id: 3, name: "Martinez Cocktail", price: 7.25, category: "Drinks", img: `${mart}` },
@@ -29,43 +31,54 @@ const menuData = [
   { id: 8, name: "Classic Waffles", price: 12.55, category: "Desserts", img:`${waff}`},
 
 
-];
+]; */
 
 function Menu() {
+  const [items, setitems] = useState([]);
   const [filter, setFilter] = useState("All");
+  const [loading, setloading] = useState(true);
 
-  const filteredItems =
+  useEffect(() => {
+    api
+      .get("/menu")
+      .then((res) => setitems(res.data))
+      .finally(() => setloading(false));
+  }, []);
+
+   const filteredItems =
     filter === "All"
-      ? menuData
-      : menuData.filter(item => item.category === filter);
+      ? items
+      : items.filter(item => item.category === filter); 
 
   return (
     <section className="menu-page">
       <div className="menu-header">
         <h1>Our Menu</h1>
         <p>
-         We consider all the drivers of change gives you the components 
-         you need to change to create a truly happens.
+          We consider all the drivers of change gives you the components you
+          need to change to create a truly happens.
         </p>
       </div>
 
       {/* Filters */}
       <div className="menu-filters">
-        {["All", "Breakfast", "Main Dishes", "Drinks", "Desserts"].map(category => (
-          <button
-            key={category}
-            className={filter === category ? "active" : ""}
-            onClick={() => setFilter(category)}
-          >
-            {category}
-          </button>
-        ))}
+        {["All", "Breakfast", "Main Dishes", "Drinks", "Desserts"].map(
+          (category) => (
+            <button
+              key={category}
+              className={filter === category ? "active" : ""}
+              onClick={() => setFilter(category)}
+            >
+              {category}
+            </button>
+          ),
+        )}
       </div>
 
       {/* Cards */}
       <div className="menu-grid">
-        {filteredItems.map(item => (
-          <div className="menu-card" key={item.id} style={{padding : "5px"}}>
+        {filteredItems.map((item) => (
+          <div className="menu-card" key={item.id} style={{ padding: "5px" }}>
             <img src={item.img} alt={item.name} />
             <div className="card-body">
               <h4>${item.price}</h4>
@@ -80,33 +93,26 @@ function Menu() {
       <div className="apps-section">
         <div className="apps-text">
           <h1>You can order through apps</h1>
-          <p>Lorem ipsum dolor sit amet consectetur adipiscing elit enim bibendum
-             sed et aliquet aliquet risus tempor semper.</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit enim bibendum
+            sed et aliquet aliquet risus tempor semper.
+          </p>
         </div>
 
         <div className="apps-logos">
-
-       
-       
-        <div className="logos">
-
+          <div className="logos">
             <img src={`${uber}`} />
-             <img src={`${gru}`} />
-             <img src={`${post}`} />
+            <img src={`${gru}`} />
+            <img src={`${post}`} />
 
             <img src={`${door}`} />
-             <img src={`${panda}`} />
-             <img src={`${deliver}`} />
+            <img src={`${panda}`} />
+            <img src={`${deliver}`} />
 
             <img src={`${insta}`} />
-             <img src={`${just}`} />
-             <img src={`${didi}`} />
+            <img src={`${just}`} />
+            <img src={`${didi}`} />
           </div>
-
-         
-      
-          
-        
         </div>
       </div>
     </section>
