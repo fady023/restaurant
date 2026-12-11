@@ -1,6 +1,6 @@
 import React from 'react'
 import "./header.css"
-import { NavLink } from 'react-router-dom'
+import { NavLink,Link } from 'react-router-dom'
 import webicon from "../../imgs/web-icon.png"
 
 
@@ -12,7 +12,7 @@ const Navbar = () => {
 
           <div className="logo">
             <span className="logo-icon">
-              <img src={webicon} />
+              <img src={webicon} alt=''/>
             </span>
             <span className="logo-text">Bistro Bliss</span>
           </div>
@@ -26,7 +26,9 @@ const Navbar = () => {
             <li><NavLink to={"/blog"}>Blog</NavLink></li>
           </ul>
 
-          <button className="btn-outline">Book A Table</button>
+          <button className="btn-outline">
+           <Link to={"/book"}>book table</Link>
+          </button>
 
         </div>
       </div>

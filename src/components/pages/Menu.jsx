@@ -33,6 +33,8 @@ import didi from "../../imgs/didifood.png" */
 
 ]; */
 
+const imgUrl = (path) => (path ? `${process.env.REACT_API}/${path}` : "");
+
 function Menu() {
   const [items, setitems] = useState([]);
   const [filter, setFilter] = useState("All");
