@@ -1,0 +1,16 @@
+.data-table { width: 100%; border-collapse: collapse; background: #fff; }
+.data-table th, .data-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #eee; font-size: 14px; }
+.data-table th { background: #faf7f5; font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+
+.badge { padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge-pending   { background: #fff4d6; color: #9a6b00; }
+.badge-confirmed { background: #dcf5e4; color: #1b7a3d; }
+.badge-rejected  { background: #fde2e2; color: #b42318; }
+
+.page-box { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+.page-box h1 { margin-bottom: 20px; }
+.page-box h2 { margin: 30px 0 12px; }
+.empty-text { color: #777; padding: 16px 0; }
+.form-error { background: #fde2e2; color: #b42318; padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
+.form-success { background: #dcf5e4; color: #1b7a3d; padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
