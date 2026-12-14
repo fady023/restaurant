@@ -11,14 +11,13 @@ export default function NotificationBell() {
     api.get("/notifications").then((res) => setData(res.data)).catch(() => {});
   }, []);
 
-  // تحميل أول مرة + تحديث كل 30 ثانية (polling بسيط بدل WebSockets)
+
   useEffect(() => {
     load();
     const id = setInterval(load, 30000);
     return () => clearInterval(id);
   }, [load]);
 
-  // قفل القايمة لما اليوزر يدوس برّاها
   useEffect(() => {
     const onClickOutside = (e) => {
       if (ref.current && !ref.current.contains(e.target)) setOpen(false);

@@ -1,0 +1,9 @@
+.bell { position: relative; }
+.bell-btn { background: none; border: none; font-size: 20px; cursor: pointer; position: relative; }
+.bell-count { position: absolute; top: -6px; right: -8px; background: #ad343e; color: #fff; font-size: 11px; min-width: 18px; height: 18px; border-radius: 999px; display: flex; align-items: center; justify-content: center; }
+.bell-menu { position: absolute; right: 0; top: 36px; width: 320px; max-height: 360px; overflow-y: auto; background: #fff; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.12); z-index: 50; }
+.bell-item { padding: 12px 14px; border-bottom: 1px solid #f1f1f1; cursor: pointer; }
+.bell-item.unread { background: #fff6f6; font-weight: 600; }
+.bell-item p { margin: 0 0 4px; font-size: 14px; }
+.bell-item small { color: #888; }
+.bell-empty { padding: 16px; color: #777; margin: 0; }
