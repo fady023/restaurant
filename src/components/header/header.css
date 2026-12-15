@@ -107,3 +107,11 @@
     display: none;
   }
 }
+
+
+.nav-auth { display: flex; align-items: center; gap: 12px; }
+.user-menu { position: relative; }
+.user-btn { background: none; border: 1px solid #ccc; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+.user-dropdown { position: absolute; right: 0; top: 44px; min-width: 170px; background: #fff; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.12); display: flex; flex-direction: column; z-index: 50; }
+.user-dropdown a, .user-dropdown button { padding: 10px 14px; text-align: left; background: none; border: none; text-decoration: none; color: #222; cursor: pointer; font-size: 14px; }
+.user-dropdown a:hover, .user-dropdown button:hover { background: #faf7f5; }
