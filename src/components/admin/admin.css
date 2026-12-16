@@ -1,0 +1,36 @@
+.admin { display: flex; min-height: 100vh; background: #f6f4f2; }
+.admin-sidebar { width: 230px; background: #1c1c1c; color: #fff; padding: 24px 18px; display: flex; flex-direction: column; }
+.admin-sidebar h2 { margin: 0 0 4px; font-size: 20px; }
+.admin-user { color: #aaa; font-size: 13px; margin: 0 0 24px; }
+.admin-sidebar nav { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.admin-sidebar nav a { color: #ddd; text-decoration: none; padding: 10px 12px; border-radius: 6px; }
+.admin-sidebar nav a.active { background: #ad343e; color: #fff; }
+.admin-sidebar-footer { display: flex; flex-direction: column; gap: 10px; }
+.admin-sidebar-footer a { color: #bbb; text-decoration: none; font-size: 14px; }
+.admin-sidebar-footer button { padding: 10px; background: transparent; color: #fff; border: 1px solid #555; border-radius: 6px; cursor: pointer; }
+
+.admin-content { flex: 1; padding: 30px; overflow-x: auto; }
+.admin-content h1 { margin: 0 0 20px; }
+.admin-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 12px; flex-wrap: wrap; }
+
+.btn { padding: 8px 14px; border: none; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.btn-primary { background: #ad343e; color: #fff; }
+.btn-success { background: #1b7a3d; color: #fff; }
+.btn-danger  { background: #b42318; color: #fff; }
+.btn-light   { background: #e9e5e1; color: #222; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.actions { display: flex; gap: 6px; }
+
+.filters { display: flex; gap: 8px; }
+.filters button { padding: 6px 14px; border: 1px solid #ccc; background: #fff; border-radius: 999px; cursor: pointer; }
+.filters button.active { background: #ad343e; color: #fff; border-color: #ad343e; }
+
+.thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 8px; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+.modal { background: #fff; width: 100%; max-width: 480px; border-radius: 10px; padding: 24px; max-height: 90vh; overflow-y: auto; }
+.modal h2 { margin-top: 0; }
+.modal form { display: flex; flex-direction: column; gap: 10px; }
+.modal label { font-size: 13px; font-weight: 600; }
+.modal input, .modal select, .modal textarea { padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
