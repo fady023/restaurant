@@ -17,6 +17,7 @@ import AdminLayout from "./components/admin/AdminLayout";
 import AdminBookings from "./components/admin/AdminBookings";
 import AdminUsers from "./components/admin/AdminUsers";
 import AdminMenu from "./components/admin/AdminMenu";
+import Footer from "./components/footer/Footer";
 
 function App() {
 
@@ -75,6 +76,8 @@ function App() {
         </Route>
 
       </Routes>
+
+      <Footer />
 
     </>
 

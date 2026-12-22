@@ -72,7 +72,8 @@
 }
 
 .contact-info {
-  margin-top: 50px;
+  width: 80%;
+  margin: 50px auto;
   display: flex;
   justify-content: space-between;
   text-align: center;

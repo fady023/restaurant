@@ -9,7 +9,7 @@ import but from "./../../imgs/Butterscotch Cake.png"
 import mint from "./../../imgs/Mint Lemonade.png"
 import choco from  "../../imgs/Chocolate Icecream.png"
 import burg from "../../imgs/Cheese Burger.png"
-import waff from "../../imgs/Classic Waffles.png"
+import waff from "../../imgs/Classic Waffles.png" */
 import uber from "../../imgs/ubereats.png"
 import gru from "../../imgs/grubhub.png"
 import post from "../../imgs/postmates.png"
@@ -18,7 +18,7 @@ import panda from "../../imgs/foodpanda.png"
 import deliver from "../../imgs/deliveroo.png"
 import insta from "../../imgs/instacart.png"
 import just from "../../imgs/justeat.png"
-import didi from "../../imgs/didifood.png" */
+import didi from "../../imgs/didifood.png"
 
 /* const menuData = [
   { id: 1, name: "Fried Eggs", price: 9.99, category: "Breakfast", img:`${fried}` },
@@ -101,21 +101,21 @@ function Menu() {
           </p>
         </div>
 
-       {/*  <div className="apps-logos">
+         <div className="apps-logos">
           <div className="logos">
-            <img src={`${uber}`} />
-            <img src={`${gru}`} />
-            <img src={`${post}`} />
+            <img src={`${uber}`}     />
+            <img src={`${gru}`}     />
+            <img src={`${post}`}     />    
 
-            <img src={`${door}`} />
-            <img src={`${panda}`} />
-            <img src={`${deliver}`} />
+            <img src={`${door}`}     />
+            <img src={`${panda}`    } />
+            <img src={`${deliver    }`} />    
 
-            <img src={`${insta}`} />
-            <img src={`${just}`} />
-            <img src={`${didi}`} />
+            <img src={`${insta}`    } />
+            <img src={`${just}`}     />
+            <img src={`${didi}`}     />
           </div>
-        </div> */}
+        </div> 
 
 
       </div>

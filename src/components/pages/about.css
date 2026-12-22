@@ -131,3 +131,207 @@ margin: 0;
 /* section 3 */
 
 
+
+/* About Information Section */
+
+.about-info {
+  width: 100%;
+  padding: 80px 20px;
+  background: #faf9f6;
+}
+
+.about-info-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-info-content h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  line-height: 1.15;
+  color: #242424;
+  margin-bottom: 15px;
+}
+
+.about-info-description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+  max-width: 480px;
+  margin-bottom: 35px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.about-stat-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  min-height: 100px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.about-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.about-stat-card h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin: 0 0 5px;
+  color: #292929;
+}
+
+.about-stat-card p {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+}
+
+.about-info-image {
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.about-info-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about-info-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-info-content h2 {
+    font-size: 30px;
+  }
+
+  .about-info-image {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-info {
+    padding: 50px 20px;
+  }
+
+  .about-info-content h2 {
+    font-size: 27px;
+  }
+
+  .about-info-image {
+    height: 260px;
+  }
+}
+
+/* section 4 - testimonials */
+
+.testimonials {
+  padding: 80px 0 100px;
+  background: #fff;
+}
+
+.testimonials-title {
+  font-family: "Playfair Display", serif;
+  font-size: 44px;
+  font-weight: 500;
+  color: #2b2b26;
+  text-align: center;
+  margin: 0 0 60px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.testimonial-card {
+  background: #f9f9f7;
+  border-radius: 12px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card h3 {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #b8283c;
+  margin: 0 0 18px;
+}
+
+.testimonial-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4a4a45;
+  margin: 0 0 24px;
+  flex-grow: 1;        
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid #e6e6e1;
+}
+
+.testimonial-author img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-author h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2b2b26;
+}
+
+.testimonial-author span {
+  font-size: 14px;
+  color: #6a6a64;
+}
+
+/* تابلت وموبايل */
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+
+  .testimonials-title {
+    font-size: 34px;
+  }
+}
