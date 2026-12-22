@@ -7,9 +7,9 @@ import {
 import api from "../api/axios";
 
 const AuthContext = createContext(null);
-export const UseAuth = () => useContext(AuthContext);
+export const useAuth = () => useContext(AuthContext);
 
-export function AuthProvider({ Children }) {
+export function AuthProvider({ children }) {
     
   const [user, setuser] = useState(null);
   const [loading, setloading] = useState(true);
@@ -59,7 +59,7 @@ export function AuthProvider({ Children }) {
         isAdmin: user?.role === "admin",
       }}
     >
-      {Children}
+      {children}
     </AuthContext.Provider>
   );
 }

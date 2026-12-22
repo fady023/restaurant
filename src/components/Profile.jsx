@@ -1,9 +1,9 @@
 import { useState } from "react";
-import api from "../../api/axios";
-import { useAuth } from "../../context/AuthContext";
-import { getErrorMessage } from "../../utils/helpers";
-import "./tables.css";
-import "./auth.css";
+import api from "../api/axios";
+import {useAuth} from "../context/AuthContext"
+import { getErrorMessage } from "../utils/helpers";
+import "./pages/tables.css";
+
 
 export default function Profile() {
   const { user, setUser } = useAuth();

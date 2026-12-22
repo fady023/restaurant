@@ -1,10 +1,10 @@
-import { UseAuth } from "../../context/AuthContext";
+import { useAuth } from "../../context/AuthContext";
 import { Link, replace, useLocation, useNavigate } from "react-router-dom";
 import { useState } from "react";
-import "./auth.css";
+import "../auth.css";
 
-export default function login() {
-  const { login } = UseAuth();
+export default function Login() {
+  const { login } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
   const [form, setForm] = useState({ email: "", password: "" });

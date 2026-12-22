@@ -33,7 +33,7 @@ import didi from "../../imgs/didifood.png" */
 
 ]; */
 
-const imgUrl = (path) => (path ? `${process.env.REACT_API}/${path}` : "");
+const imgUrl = (path) => (path ? `${process.env.REACT_APP_API_URL}/${path}` : "");
 
 function Menu() {
   const [items, setitems] = useState([]);
@@ -81,7 +81,7 @@ function Menu() {
       <div className="menu-grid">
         {filteredItems.map((item) => (
           <div className="menu-card" key={item.id} style={{ padding: "5px" }}>
-            <img src={item.img} alt={item.name} />
+            <img src={imgUrl(item.image)} alt={item.name} />
             <div className="card-body">
               <h4>${item.price}</h4>
               <h3>{item.name}</h3>
@@ -101,7 +101,7 @@ function Menu() {
           </p>
         </div>
 
-        <div className="apps-logos">
+       {/*  <div className="apps-logos">
           <div className="logos">
             <img src={`${uber}`} />
             <img src={`${gru}`} />
@@ -115,7 +115,9 @@ function Menu() {
             <img src={`${just}`} />
             <img src={`${didi}`} />
           </div>
-        </div>
+        </div> */}
+
+
       </div>
     </section>
   );
