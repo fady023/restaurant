@@ -20,10 +20,10 @@ const Home = () => {
 
           <div className="hero-buttons">
             <button className="btn-primary">
-              <Link to={"/book"}>book table</Link>
+              <Link to={"/book"}>Book Table</Link>
             </button>
 
-            <button className="btn-primary">Book A Table</button>
+
             <button className="btn-outline">
               <Link to={"/menu"}>Menu</Link>
             </button>

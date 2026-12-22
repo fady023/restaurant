@@ -29,6 +29,10 @@
     border-radius: 30px;
     padding: 12px 28px;cursor: pointer;
 }
+.btn-primary a{
+  color: white;
+  text-decoration: none;
+}
 .btn-primary:hover {
   background: #922c2c;
 }
